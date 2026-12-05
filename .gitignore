@@ -1,0 +1,9 @@
+# Binários gerados pelo go build
+*.exe
+*.out
+brl-converter-go
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
